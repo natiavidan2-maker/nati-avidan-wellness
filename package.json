@@ -1,0 +1,22 @@
+{
+  "name": "nati-avidan-wellness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nati Avidan Wellness — boutique studio website (HTML/CSS/JS multi-page, Vite-powered)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["nati-avidan", "wellness", "boutique-studio", "tel-aviv"],
+  "author": "Nati Avidan Wellness",
+  "license": "UNLICENSED"
+}

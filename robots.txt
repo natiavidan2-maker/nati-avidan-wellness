@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Block development / prototype pages (not for indexing)
+Disallow: /index-prototype-arch

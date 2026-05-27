@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Core pages -->
+  <url>
+    <loc>https://natiavidan.com/</loc>
+    <lastmod>2026-05-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://natiavidan.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://natiavidan.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://natiavidan.com/"/>
+  </url>
+  <url>
+    <loc>https://natiavidan.com/en/</loc>
+    <lastmod>2026-05-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://natiavidan.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://natiavidan.com/en/"/>
+  </url>
+
+  <!-- Brand / Story -->
+  <url><loc>https://natiavidan.com/about.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+
+  <!-- Services -->
+  <url><loc>https://natiavidan.com/studio.html</loc><lastmod>2026-05-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://natiavidan.com/nutrition.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://natiavidan.com/imbody.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://natiavidan.com/infrabike.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+
+  <!-- Engagement -->
+  <url><loc>https://natiavidan.com/shop.html</loc><lastmod>2026-05-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://natiavidan.com/journal.html</loc><lastmod>2026-05-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://natiavidan.com/gallery.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://natiavidan.com/contact.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://natiavidan.com/refer.html</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Articles · 12 -->
+  <url><loc>https://natiavidan.com/article-recovery-vs-training.html</loc><lastmod>2026-05-27</lastmod><ch
